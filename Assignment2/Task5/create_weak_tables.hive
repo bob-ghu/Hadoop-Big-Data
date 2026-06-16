@@ -1,0 +1,21 @@
+USE indigenous;
+
+CREATE TABLE rel_code_name ( lng_code STRING, lng_name STRING )
+ROW FORMAT DELIMITED FIELDS TERMINATED BY '\t' STORED AS TEXTFILE;
+LOAD DATA LOCAL INPATH '/home/training/Assignment2/rel/rel_code_name/part-r-00000' INTO TABLE rel_code_name;
+
+CREATE TABLE rel_code_st ( lng_code STRING, lng_st STRING )
+ROW FORMAT DELIMITED FIELDS TERMINATED BY '\t' STORED AS TEXTFILE;
+LOAD DATA LOCAL INPATH '/home/training/Assignment2/rel/rel_code_st/part-r-00000' INTO TABLE rel_code_st;
+
+CREATE TABLE rel_code_synonym ( lng_code STRING, lng_synonym STRING )
+ROW FORMAT DELIMITED FIELDS TERMINATED BY '\t' STORED AS TEXTFILE;
+LOAD DATA LOCAL INPATH '/home/training/Assignment2/rel/rel_code_synonym/part-r-00000' INTO TABLE rel_code_synonym;
+
+CREATE TABLE rel_code_thl ( lng_code STRING, lng_thl STRING )
+ROW FORMAT DELIMITED FIELDS TERMINATED BY '\t' STORED AS TEXTFILE;
+LOAD DATA LOCAL INPATH '/home/training/Assignment2/rel/rel_code_thl/part-r-00000' INTO TABLE rel_code_thl;
+
+CREATE TABLE rel_code_thp ( lng_code STRING, lng_thp STRING )
+ROW FORMAT DELIMITED FIELDS TERMINATED BY '\t' STORED AS TEXTFILE;
+LOAD DATA LOCAL INPATH '/home/training/Assignment2/rel/rel_code_thp/part-r-00000' INTO TABLE rel_code_thp;

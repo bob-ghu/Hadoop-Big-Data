@@ -1,0 +1,26 @@
+CREATE DATABASE indigenous;
+USE indigenous;
+
+CREATE TABLE lng_id ( lng_code STRING, a_lng_lat STRING, a_lng_lng STRING, lng_url STRING )
+ROW FORMAT DELIMITED FIELDS TERMINATED BY '\t' STORED AS TEXTFILE;
+LOAD DATA LOCAL INPATH '/home/training/Assignment2/lng/lng_id/part-m-00000' INTO TABLE lng_id;
+
+CREATE TABLE lng_name ( lng_name STRING )
+ROW FORMAT DELIMITED FIELDS TERMINATED BY '\t' STORED AS TEXTFILE; 
+LOAD DATA LOCAL INPATH '/home/training/Assignment2/lng/lng_name/part-r-00000' INTO TABLE lng_name;
+
+CREATE TABLE lng_st ( lng_st STRING )
+ROW FORMAT DELIMITED FIELDS TERMINATED BY '\t' STORED AS TEXTFILE;
+LOAD DATA LOCAL INPATH '/home/training/Assignment2/lng/lng_st/part-r-00000' INTO TABLE lng_st;
+
+CREATE TABLE lng_synonym ( lng_synonym STRING )
+ROW FORMAT DELIMITED FIELDS TERMINATED BY '\t' STORED AS TEXTFILE;
+LOAD DATA LOCAL INPATH '/home/training/Assignment2/lng/lng_synonym/part-r-00000' INTO TABLE lng_synonym;
+
+CREATE TABLE lng_thl ( lng_thl STRING )
+ROW FORMAT DELIMITED FIELDS TERMINATED BY '\t' STORED AS TEXTFILE;
+LOAD DATA LOCAL INPATH '/home/training/Assignment2/lng/lng_thl/part-r-00000' INTO TABLE lng_thl;
+
+CREATE TABLE lng_thp ( lng_thp STRING )
+ROW FORMAT DELIMITED FIELDS TERMINATED BY '\t' STORED AS TEXTFILE;
+LOAD DATA LOCAL INPATH '/home/training/Assignment2/lng/lng_thp/part-r-00000' INTO TABLE lng_thp;
